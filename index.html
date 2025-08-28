@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>MNIST Digit Recognition</title>
+             <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+              <link rel="stylesheet" href="css/styles.css">
+   </head>
+   <body>
+      <div class="container">
+         <div class="header">
+                         <h1>Digit Recognition</h1>
+             <p>Write a digit by hand and watch it get classified in real time by a machine learning model trained on the MNIST dataset.</p>
+         </div>
+
+         <div class="main-content">
+            <div class="drawing-section">
+               <h3>Drawing Canvas</h3>
+               <div class="drawing-container">
+                  <svg id="drawingGrid" width="280" height="280"></svg>
+               </div>
+                               <div class="controls">
+                   <button class="btn btn-primary" id="clearBtn">Clear Canvas</button>
+                </div>
+            </div>
+
+            <div class="prediction-section">
+               <h3>AI Predictions</h3>
+               <div class="prediction-container">
+                  <div class="loading" id="loading">
+                     <div class="spinner"></div>
+                     <p>Loading AI model...</p>
+                  </div>
+                  <svg id="svg-chart"></svg>
+                  <div class="prediction-info" id="predictionInfo">
+                     <h4>Ready to predict!</h4>
+                     <p>Start drawing a digit to see real-time predictions</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+                   <div class="footer">
+             <p>Made with 💕 by <a href="https://github.com/Htet-Kaung-San" target="_blank" rel="noopener noreferrer">hksamm</a></p>
+          </div>
+      </div>
+
+      <script src="https://d3js.org/d3.v3.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@1.2.3"></script>
+      <script src="js/script.js"></script>
+   </body>
+</html>

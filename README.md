@@ -12,6 +12,8 @@ A real-time digit recognition web application that uses machine learning to clas
 
 ## 🚀 Live Demo
 
+**[Try it live!](https://interactive-digit-classifier.onrender.com)**
+
 Draw digits on the canvas and watch the AI model predict them in real-time with confidence scores.
 
 ## 🛠️ Technologies Used

@@ -39,14 +39,6 @@ mnist-draw/
 └── README.md           # This file
 ```
 
-## 🏃‍♂️ Quick Start
-
-1. **Clone or Download** the project files
-2. **Open** `index.html` in a modern web browser
-3. **Wait** for the AI model to load (you'll see a loading spinner)
-4. **Start drawing** digits on the canvas
-5. **Watch** real-time predictions and confidence scores
-
 ## 🎨 How to Use
 
 1. **Drawing**: Click and drag on the canvas to draw digits
@@ -71,44 +63,8 @@ mnist-draw/
 - Smooth transitions and hover effects
 - Responsive design for different screen sizes
 
-## 🌐 Browser Compatibility
-
-- Chrome (recommended)
-- Firefox
-- Safari
-- Edge
-- Mobile browsers (iOS Safari, Chrome Mobile)
-
-## 📱 Mobile Support
-
-The application is fully responsive and works on mobile devices:
-- Touch drawing support
-- Optimized layout for small screens
-- Touch-friendly controls
-
-## 🤝 Contributing
-
-Feel free to contribute to this project by:
-- Reporting bugs
-- Suggesting new features
-- Improving the UI/UX
-- Optimizing performance
-
-## 📄 License
-
-This project is open source and available under the MIT License.
-
 ## 👨‍💻 Author
 
 Made with 💕 by [hksamm](https://github.com/Htet-Kaung-San)
-
-## 🙏 Acknowledgments
-
-- MNIST dataset creators
-- TensorFlow.js team
-- D3.js community
-- Inter font designers
-
----
 
 **Note**: The AI model requires an internet connection to load initially, but predictions work offline once loaded.
